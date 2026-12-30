@@ -1,0 +1,43 @@
+name: 体验与平衡 / Playtest feedback
+description: 说说哪条线索帮了你，或是哪一关卡住了 / Tell us what helped or where you got stuck
+title: "[Playtest] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        每条反馈说一件事即可。这里公开可见，请隐去玩家名、地址、聊天、联系方式和本机路径，勿上传存档或完整日志。
+        One moment per report is enough. Reports are public. Redact names, addresses, chat, contact details and local paths. Keep full logs and saves private.
+  - type: dropdown
+    id: topic
+    attributes:
+      label: 最想聊什么？ / Topic
+      options:
+        - 遗迹、路径与探索 / Ruins, navigation and exploration
+        - 线索、报点与分工 / Clues, callouts and roles
+        - 首领难度与技能预警 / Boss difficulty and attack cues
+        - 宝箱、锻造或附魔 / Chests, forging or enchantments
+        - 画面与模型 / Scenery and models
+        - 原版与完整端混合组队 / Mixed parties
+        - 性能或其他体验 / Performance or other
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: 版本、人数和模式 / Version, party size and mode
+      placeholder: "0.15.0 · 3 人混合组队，我用原版 / Mixed party of 3, vanilla client"
+    validations:
+      required: true
+  - type: textarea
+    id: moment
+    attributes:
+      label: 哪一刻让你印象最深？ / What stood out?
+      description: 当时你在哪里？看到了什么？接下来做了什么？Where were you, what did you see and what did you do next?
+      placeholder: "龙心交给队友后，我第一次进入心境…… / I handed the heart to my teammate and entered the inner realm…"
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 希望保留或改进什么？ / What should stay or change?
+      description: 如果队友看到的画面不同，也可以描述差异。If teammates saw something different, describe it here.
