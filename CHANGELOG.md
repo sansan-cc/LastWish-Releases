@@ -2,7 +2,23 @@
 
 [中文首页](README.md) · [English home](README_EN.md) · [安装与回退 / Setup and rollback](INSTALL.md)
 
-## 最后一愿 · LastWish 0.15.0 Beta 1
+## 最后一愿 · 0.15.1 Beta 1
+
+`v0.15.1-beta.1` · Minecraft Java Edition 26.3 · Fabric · 内部版本 / In-game version `0.15.1`
+
+- 从女王的密令开始，六幕剧情、三处秘境与 15 张云海绘签的线索相互呼应。归心廊新增八灯净化演出。剧情和对白仍会继续调整。
+- 完整端新增八段角色拟声与独立中文字幕。井底的队友可能听到不同的低语，独行者也能听到两种。原版玩家获准参战后通过私人消息阅读剧情。
+- 远征队可在王庭用 `/lastwish story` 回顾本轮已完成的章节。通关保留存档点，仍需全队同意才能重开。
+- 从 0.15.0 升级时沿用现有王庭地形和进度。已安装模组的客户端与服务器需要同步更新。[升级说明](INSTALL.md)
+
+### Changes in this beta
+
+- A royal order begins a revised story spanning six acts, three hidden crossings and 15 Cloudsea Charts. The eight beacons now lead to a new finale sequence. Story and dialogue remain in development.
+- Full clients get eight nonverbal character sounds and dedicated Chinese subtitles. Party members can hear different whispers. Solo players can hear both. Admitted vanilla players receive the dialogue in private messages.
+- Expedition members can use `/lastwish story` in the Court to read unlocked chapters from their current run. Starting a new run after completion still requires a unanimous vote.
+- Upgrading from 0.15.0 preserves the existing Court and progress. [Update the server and modded clients together](INSTALL.md).
+
+## 最后一愿 · 0.15.0 Beta 1
 
 `v0.15.0-beta.1` · Minecraft Java Edition 26.3 · Fabric · 内部版本 / In-game version `0.15.0`
 

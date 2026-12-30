@@ -1,8 +1,8 @@
 # 《最后一愿》第三方组件 | Third-party notices
 
-适用于 `LastWish-0.15.0-mc26.3.jar`。安装时只需将 JAR 放入 `mods/`，无需单独安装下表中的库。下列链接仅指向第三方项目。《最后一愿》的开发源码未公开。
+适用于 `LastWish-0.15.1-mc26.3.jar`。安装时只需将 JAR 放入 `mods/`，无需单独安装下表中的库。下列链接仅指向第三方项目。《最后一愿》的开发源码未公开。
 
-This notice accompanies `LastWish-0.15.0-mc26.3.jar`. The following libraries are bundled. The links point to upstream projects. LastWish development sources are private.
+This notice accompanies `LastWish-0.15.1-mc26.3.jar`. The following libraries are bundled. The links point to upstream projects. The mod’s development sources remain private.
 
 | 组件 · Component | 版本 · Version | 组件声明 · Declared license |
 | --- | --- | --- |

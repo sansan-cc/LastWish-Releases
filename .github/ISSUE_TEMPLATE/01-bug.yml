@@ -25,7 +25,7 @@ body:
     attributes:
       label: 版本和环境 / Versions and environment
       description: 有其他模组时，请列出与故障有关的名称和版本。List related mods and their versions if known.
-      placeholder: "LastWish 0.15.0 · MC 26.3 · Fabric Loader 0.20.1 · Java 25 · Windows"
+      placeholder: "最后一愿 0.15.1 Beta 1 · MC 26.3 · Fabric Loader 0.20.1 · Java 25 · Windows"
     validations:
       required: true
   - type: input

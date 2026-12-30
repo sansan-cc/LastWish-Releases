@@ -6,11 +6,17 @@
 
 ### 下载的压缩包里为什么没有模组？
 
-在本仓库的 **Releases → v0.15.0-beta.1 → Assets** 中下载 `LastWish-0.15.0-mc26.3.jar`。GitHub 自动生成的压缩包只含发行资料。安装后用 `/lastwish version` 核对版本，显示 `0.15.0` 即为这一版的内部版本号。
+在本仓库的 **Releases → v0.15.1-beta.1 → Assets** 中下载 `LastWish-0.15.1-mc26.3.jar`。GitHub 自动生成的压缩包只含发行资料。安装后用 `/lastwish version` 核对版本，显示 `0.15.1` 即为这一版的内部版本号。
 
 ### 原版玩家能走到哪里，能看到图里的龙吗？
 
 先用 `/lastwish mode` 检查自己的模式。默认配置下，原版客户端可参观月泊渡。要参战，请安装与服务器相同的 JAR，或请服主[开放混合远征](CONFIG.md)。每个世界同时支持一支 1–6 人队伍，访客不占名额。原版玩家即使获准参战，也会看到替代模型。留意粒子范围和个人首领栏的提示，尤其是衔月的噬咬预警。
+
+### 为什么角色说话听不懂？错过字幕还能回看吗？
+
+角色使用短拟声，台词含义看中文字幕。完整端可在游戏声音设置里调节语音音量。原版玩家获准参战后会收到私人文字消息。队友听到的低语可能不同，解谜时请以战斗提示和报点为准。
+
+在王庭输入 `/lastwish story` 回顾本轮最近完成的章节。加编号可回看已解锁的部分。序章为 0，第一至四幕为 1–4，第五幕的上、下层分别为 5 和 6，终幕为 7。回顾只显示文字，不会重复发奖。已通关的 0.15.0 存档升级后可直接用 `/lastwish story 7` 补读。
 
 ### 只在客户端安装，为什么联机时没有内容？
 
@@ -52,15 +58,21 @@
 
 ### Why is there no mod in the ZIP?
 
-In this repository's **Releases → v0.15.0-beta.1 → Assets**, download `LastWish-0.15.0-mc26.3.jar`. GitHub's automatic archives contain release materials only. The mod reports its internal version as `0.15.0` in `/lastwish version`.
+In this repository's **Releases → v0.15.1-beta.1 → Assets**, download `LastWish-0.15.1-mc26.3.jar`. GitHub's automatic archives contain release materials only. The mod reports its internal version as `0.15.1` in `/lastwish version`.
 
 ### Why am I stuck at the harbor? Why does the dragon look different?
 
 Check `/lastwish mode`. By default, vanilla clients can visit the harbor. To join the expedition, install the same JAR as the server or ask your host to [enable mixed parties](CONFIG.md). Each world supports one party of 1–6 players at a time. Visitors take no slots. Even with expedition access, vanilla clients see substitute models. Follow the particle boundaries and your private boss bar, especially during Xianyue's bite.
 
+### What language do the characters speak? Can I replay a line?
+
+The characters use nonverbal sounds with Chinese subtitles. Full clients can adjust the Voice volume. Vanilla players admitted to the expedition receive private text messages. Teammates may hear different whispers. Follow combat prompts and callouts during puzzles.
+
+In the Court, use `/lastwish story` for the last chapter completed on this run. Add a number to read an unlocked chapter. Use 0 for the prologue, 1–4 for the first four acts, 5 and 6 for the two floors of Act V, and 7 for the finale. A recap displays text and grants no additional rewards. A completed 0.15.0 save can access `/lastwish story 7` after upgrading.
+
 ### Why is my client mod inactive online?
 
-Local single-player worlds have full features. On an external server without LastWish, the mod stays dormant. Key bindings remain visible in settings.
+Local single-player worlds have full features. On an external server without the mod, the mod stays dormant. Key bindings remain visible in settings.
 
 ### How do I find my first ruin and offer the token?
 
